@@ -1,0 +1,9 @@
+columns:
+    title:
+        label: Название
+        type: text
+    products_count:
+        label: Продуктов
+        relation: products
+        useRelationCount: true
+        type: number

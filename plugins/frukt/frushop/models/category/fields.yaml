@@ -1,0 +1,27 @@
+fields:
+    title:
+        label: Название
+        span: auto
+        type: text
+    slug:
+        label: 'url записи'
+        span: auto
+        type: text
+        preset: title
+    is_active:
+        label: Активно
+        span: auto
+        type: switch
+        default: true
+    parent:
+        label: 'Родительская категория'
+        nameFrom: title
+        descriptionFrom: description
+        span: auto
+        type: relation
+        emptyOption: ---Родительская категория---
+    desc:
+        label: 'Описание категории'
+        size: large
+        span: full
+        type: richeditor

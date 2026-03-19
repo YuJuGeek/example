@@ -1,0 +1,6 @@
+{% for product in items %}
+    {% partial __SELF__ ~ "::make_card_product" product = product %}
+{% else %}
+    <div>В категории нет продуктов</div>
+{% endfor %}
+

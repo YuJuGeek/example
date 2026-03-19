@@ -1,0 +1,10 @@
+name: BlogTags
+form: $/frukt/plushki/models/blogtag/fields.yaml
+modelClass: Frukt\Plushki\Models\BlogTag
+defaultRedirect: frukt/plushki/blogtags
+create:
+    redirect: 'frukt/plushki/blogtags/update/:id'
+    redirectClose: frukt/plushki/blogtags
+update:
+    redirect: frukt/plushki/blogtags
+    redirectClose: frukt/plushki/blogtags

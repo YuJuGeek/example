@@ -1,0 +1,51 @@
+fields:
+    title:
+        label: Заголовок
+        span: auto
+        type: text
+    slug:
+        label: 'URL записи'
+        span: auto
+        type: text
+        preset: title
+    short:
+        label: Отрывок
+        size: small
+        span: full
+        type: textarea
+    desc:
+        label: Пост
+        size: large
+        mode: tab
+        span: full
+        type: markdown
+    is_published:
+        label: 'Опубликовано?'
+        span: auto
+        type: switch
+    published_at:
+        label: 'Дата публикации'
+        mode: datetime
+        span: auto
+        type: datepicker
+        trigger:
+            action: show
+            field: is_published
+            condition: checked
+    tags:
+        label: Теги
+        mode: relation
+        separator: comma
+        customTags: true
+        useKey: false
+        span: full
+        type: taglist
+    image:
+        label: Изображение
+        mode: image
+        useCaption: 0
+        thumbOptions:
+            mode: crop
+            extension: auto
+        span: auto
+        type: fileupload

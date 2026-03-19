@@ -1,0 +1,20 @@
+1.0.1:
+    - 'Initialize plugin.'
+1.0.2:
+    - 'Created table frukt_plushki_'
+    - builder_table_create_frukt_plushki_.php
+1.0.3:
+    - 'Updated table frukt_plushki_'
+    - builder_table_update_frukt_plushki_.php
+1.0.4:
+    - 'Created table frukt_plushki_subscribers'
+    - builder_table_create_frukt_plushki_subscribers.php
+1.0.5:
+    - 'Created table frukt_plushki_blog_posts'
+    - builder_table_create_frukt_plushki_blog_posts.php
+1.0.6:
+    - 'Created table frukt_plushki_blog_tags'
+    - builder_table_create_frukt_plushki_blog_tags.php
+1.0.7:
+    - 'Created table frukt_plushki_posts_tags many to many relation'
+    - ./migration107.php

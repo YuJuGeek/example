@@ -1,0 +1,13 @@
+<div class="container">
+    <div class="card mt-3">
+        <div class="d-flex justify-content-start flex-column">
+            {% for item in categories %}
+<!--            {{ dump(item) }}-->
+                {% partial __SELF__~"::make_category_list" item = item %}
+            {% else %}
+                <div>Категории отсутствуют</div>
+            {% endfor %}
+        </div>
+    </div>
+</div>
+

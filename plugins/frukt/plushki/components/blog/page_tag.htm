@@ -1,0 +1,23 @@
+Все посты с тегом <strong>#{{ item.name }}</strong>
+
+<div class="card mt-3">
+    {% for item in item.posts %}
+        <div class="card m-3">
+            <div class="card-body">
+                <h4>{{ item.title }}</h4>
+                {{ item.published_at.diffforhumans() }}
+                <div>
+                    {% for item in item.tags %}
+                    <span class="badge bg-primary" >
+                        <a href="/blog/tag/{{ item.slug }}">
+                            #{{ item.name }}
+                        </a>
+                    </span>
+                    {% endfor %}
+                </div>
+                <p>{{ item.short }}</p>
+                <a href="/blog/{{ item.slug }}">Читать далее</a>
+            </div>
+        </div>
+    {% endfor %}
+</div>

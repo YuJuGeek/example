@@ -1,0 +1,10 @@
+name: Subscribers
+form: $/frukt/plushki/models/subscriber/fields.yaml
+modelClass: Frukt\Plushki\Models\Subscriber
+defaultRedirect: frukt/plushki/subscribers
+create:
+    redirect: 'frukt/plushki/subscribers/update/:id'
+    redirectClose: frukt/plushki/subscribers
+update:
+    redirect: frukt/plushki/subscribers
+    redirectClose: frukt/plushki/subscribers

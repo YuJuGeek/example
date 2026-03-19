@@ -1,0 +1,14 @@
+fields:
+    name:
+        label: 'Имя пользователя'
+        span: auto
+        type: text
+    email:
+        label: 'Email пользователя'
+        span: auto
+        type: text
+    message:
+        label: Сообщение
+        size: large
+        span: full
+        type: textarea

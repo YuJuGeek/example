@@ -1,0 +1,9 @@
+columns:
+    name:
+        label: Тег
+        type: text
+    posts_counter:
+        label: Постов
+        relation: posts
+        useRelationCount: true
+

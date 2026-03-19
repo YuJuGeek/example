@@ -1,0 +1,12 @@
+list: $/frukt/plushki/models/feedback/columns.yaml
+modelClass: Frukt\Plushki\Models\Feedback
+title: Feedbacks
+noRecordsMessage: 'backend::lang.list.no_records'
+showSetup: true
+showCheckboxes: true
+recordsPerPage: 20
+toolbar:
+    buttons: list_toolbar
+    search:
+        prompt: 'backend::lang.list.search_prompt'
+recordUrl: 'frukt/plushki/feedbacks/update/:id'

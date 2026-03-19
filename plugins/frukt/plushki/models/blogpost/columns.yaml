@@ -1,0 +1,22 @@
+columns:
+    title:
+        label: Название
+        type: text
+    image:
+        label: изображение
+        type: image
+    is_published:
+        label: Опубликовано
+        type: switch
+    published_at:
+        label: Публикация
+        type: timesince
+    created_at:
+        label: Создано
+        type: datetime
+        format: 'd.m.Y H:i'
+    updated_at:
+        label: Обновлено
+        type: datetime
+        format: "\t d.m.Y H:i"
+    filter: config_filter.yaml

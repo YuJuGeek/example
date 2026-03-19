@@ -1,0 +1,11 @@
+<div class="container">
+    {% if this.page.id == 'blog-posts' %}
+        {% partial __SELF__~"::page_posts" %}
+    {% elseif this.page.id == 'blog-post' %}
+        {% partial __SELF__~"::page_post" %}
+    {% elseif this.page.id == 'blog-tag' %}
+        {% partial __SELF__~"::page_tag" %}
+    {% endif %}
+</div>
+
+

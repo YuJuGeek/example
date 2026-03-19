@@ -1,0 +1,26 @@
+plugin:
+    name: 'frukt.plushki::lang.plugin.name'
+    description: 'frukt.plushki::lang.plugin.description'
+    author: Frukt
+    icon: 'far icon-lemon'
+navigation:
+    main-menu-item:
+        label: Обращения
+        url: /frukt/plushki/feedbacks
+        icon: icon-lemon-o
+    main-menu-item2:
+        label: Подписчики
+        url: frukt/plushki/subscribers
+        icon: icon-tags
+    main-menu-item3:
+        label: 'Записи блога'
+        url: frukt/plushki/blogposts
+        icon: icon-hdd-o
+    main-menu-item4:
+        label: Теги
+        url: frukt/plushki/blogtags
+        icon: icon-life-ring
+    main-menu-item5:
+        label: 'Создать пост'
+        url: frukt/plushki/blogposts/create
+        icon: icon-plus

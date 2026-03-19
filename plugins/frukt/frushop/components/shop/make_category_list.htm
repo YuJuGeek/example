@@ -1,0 +1,12 @@
+<div>
+    <a href="/shop/c/{{ item.slug }}">{{ item.title }}</a>
+</div>
+{% if item.children.count() > 0 %}
+    {% for child in item.children %}
+        {% if child.is_active %}
+            {% partial __SELF__~"::make_category_list" item = child %}
+        {% endif %}
+    {% endfor %}
+{% endif %}
+
+

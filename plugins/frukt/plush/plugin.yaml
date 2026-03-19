@@ -1,0 +1,5 @@
+plugin:
+    name: 'frukt.plush::lang.plugin.name'
+    description: 'frukt.plush::lang.plugin.description'
+    author: Frukt
+    icon: 'far icon-check-square'

@@ -1,0 +1,10 @@
+name: Feedbacks
+form: $/frukt/plushki/models/feedback/fields.yaml
+modelClass: Frukt\Plushki\Models\Feedback
+defaultRedirect: frukt/plushki/feedbacks
+create:
+    redirect: 'frukt/plushki/feedbacks/update/:id'
+    redirectClose: frukt/plushki/feedbacks
+update:
+    redirect: frukt/plushki/feedbacks
+    redirectClose: frukt/plushki/feedbacks

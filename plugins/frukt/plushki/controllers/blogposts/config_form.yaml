@@ -1,0 +1,10 @@
+name: BlogPosts
+form: $/frukt/plushki/models/blogpost/fields.yaml
+modelClass: Frukt\Plushki\Models\BlogPost
+defaultRedirect: frukt/plushki/blogposts
+create:
+    redirect: 'frukt/plushki/blogposts/update/:id'
+    redirectClose: frukt/plushki/blogposts
+update:
+    redirect: frukt/plushki/blogposts
+    redirectClose: frukt/plushki/blogposts

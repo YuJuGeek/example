@@ -1,0 +1,47 @@
+fields:
+    title:
+        label: Название
+        span: auto
+        type: text
+    slug:
+        label: 'URL записи'
+        span: auto
+        type: text
+        preset: title
+    desc:
+        label: 'Описание продукта'
+        size: huge
+        span: full
+        type: richeditor
+    categories:
+        label: Категории
+        nameFrom: title
+        descriptionFrom: description
+        span: auto
+        type: relation
+
+tabs:
+    fields:
+        info_offers@create:
+            type: partial
+            tab: Предложения
+        relation_offers@update:
+            type: partial
+            path: $/frukt/frushop/models/product/_relation_offers.htm
+            tab: Предложения
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

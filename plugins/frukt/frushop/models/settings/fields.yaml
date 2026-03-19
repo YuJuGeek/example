@@ -1,0 +1,8 @@
+# ===================================
+#  Form Field Definitions
+# ===================================
+
+fields:
+    is_show_js:
+        label: 'Показывать JS'
+        type: switch

@@ -1,0 +1,10 @@
+# ===================================
+# Filter Scope Definitions
+# ===================================
+
+scopes:
+    category:
+        label: Категории
+        modelClass: Frukt\Plushki\Models\BlogPost
+        conditions: category_id in (:filtered)
+        nameFrom: title

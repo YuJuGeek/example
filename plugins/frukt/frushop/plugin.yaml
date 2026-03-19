@@ -1,0 +1,18 @@
+plugin:
+    name: 'frukt.frushop::lang.plugin.name'
+    description: 'frukt.frushop::lang.plugin.description'
+    author: Frukt
+    icon: 'fas icon-shopping-bag'
+navigation:
+    main-menu-item:
+        label: Категории
+        url: frukt/frushop/categories
+        icon: icon-clipboard
+    main-menu-item2:
+        label: FruShop
+        url: /
+        icon: icon-apple
+    main-menu-item3:
+        label: Продукты
+        url: frukt/frushop/products
+        icon: icon-shopping-cart

@@ -1,0 +1,12 @@
+list: $/frukt/plushki/models/blogtag/columns.yaml
+modelClass: Frukt\Plushki\Models\BlogTag
+title: BlogTags
+noRecordsMessage: 'backend::lang.list.no_records'
+showSetup: true
+showCheckboxes: true
+recordsPerPage: 20
+toolbar:
+    buttons: list_toolbar
+    search:
+        prompt: 'backend::lang.list.search_prompt'
+recordUrl: 'frukt/plushki/blogtags/update/:id'
